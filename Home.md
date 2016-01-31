@@ -1,13 +1,13 @@
 # Welcome to the DontBeLast wiki!
 
-DontBeLast is turn based 2 player game.
+DontBeLast is turn based 2 player game.<br>
 
-Initial game board:
-1
-11
-111
-1111
-11111
+Initial game board:<br>
+1<br>
+11<br>
+111<br>
+1111<br>
+11111<br>
 
 Rules:
 1. The player can cut only 1's
